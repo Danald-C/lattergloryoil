@@ -1,0 +1,172 @@
+@charset "utf-8";
+/* CSS Document */
+
+section.content{
+	font: 1em Bitter, "Helvetica", Georgia, Times, Times New Roman, serif;
+	margin-top: 40px;
+	}
+section.content article.pageArticle{
+	background: #fff;
+	width: 1000px;
+	margin: 15px auto;
+	padding: 20px;
+	overflow: hidden;
+	}
+section.content article:nth-of-type(1) h2{
+	background: #096902;
+	color: #fff;
+	font-size: 2em;
+	padding: 10px;
+	margin-bottom: 15px;
+	}
+section.content article#pageArticle-1 span{
+	color: #cd0d0d;
+	padding: 10px 0;
+	}
+section.content article:nth-of-type(2) form{
+	//border: 1px solid #ccc;
+	}
+section.content article:nth-of-type(2) form div.find-us{
+	float: left;
+	margin: 0 auto;
+	padding: 15px;
+	}
+section.content article:nth-of-type(2) form div:first-child{
+	width: 38%;
+	}
+section.content article:nth-of-type(2) form div:last-child{
+	width: 56%;
+	}
+section.content article:nth-of-type(2) form div input, textarea, select{
+	margin-bottom: 10px;
+	}
+section.content article:nth-of-type(2) form div input[type=text],
+section.content article:nth-of-type(2) form div input[type=email]{
+	width: 332px;
+	padding: 10px 20px;
+	//margin: 10px;
+	color: #000;
+	background: #ffffff;
+	border: 1px solid #096902;
+	}
+section.content article:nth-of-type(2) form div textarea{
+	width: 342px;
+	height: 150px;
+	padding: 10px 15px;
+	//margin: 10px;
+	color: #000;
+	background: #ffffff;
+	border: 1px solid #096902;
+	//border-radius: 7px;
+    outline: 0;
+	}
+section.content article:nth-of-type(2) form div input[type=submit]{
+	//margin: 3px 10px;
+	padding: 15px;
+	width: 374px;
+	background: #cd0d0d;
+	color: #fff;
+	border: 1px solid #cd0d0d;
+	cursor: pointer;
+    outline:0;
+	transition: .6s;
+	}
+section.content article:nth-of-type(2) form div input[type=submit]:hover{
+	background: none;
+	color: #cd0d0d;
+	}
+	
+section.content article:nth-of-type(2) form div select{
+	width: 560px;
+	padding: 15px;
+	cursor: pointer;
+	border: 1px solid #096902;
+	
+	/* This is for Progressive Enhancement. */
+	/* JavaScript is enabling it. */
+	display: none;
+	}
+section.content article:nth-of-type(2) form div section#select-address{
+	position: relative;
+	display: none;
+	margin-bottom: 10px;
+	letter-spacing: 5px;
+	word-spacing: 8px;
+	//overflow: hidden;
+	cursor: pointer;
+	}
+section.content article:nth-of-type(2) form div section#select-address article#selected-list{
+	background: #096902;
+	color: #fff;
+	font-size: 1.2em;
+	font-weight: bold;
+	padding: 10px;
+	border: 1px solid #096902;
+	overflow: hidden;
+	transition: .3s;
+	}
+section.content article:nth-of-type(2) form div section#select-address article#selected-list:hover{
+	background-color: rgba(9, 105, 2, 0.7);
+	}
+section.content article:nth-of-type(2) form div section#select-address article#selected-list div:first-child{
+	float: left;
+	width: 500px;
+	}
+section.content article:nth-of-type(2) form div section#select-address article#selected-list div:last-child{
+	position: relative;
+	float: right;
+	background: #fff;
+	width: 25px;
+	padding: 5px 5px;
+	}
+section.content article:nth-of-type(2) form div section#select-address article#selected-list div span{
+	content: "";
+	position: relative;
+	top: -3px;
+	left: 5px;
+	display: block;
+	width: 10px;
+	height: 10px;
+	border: solid #096902;
+	border-width: 0 4px 4px 0;
+	-webkit-transform: rotate(45deg);
+	-moz-transform: rotate(45deg);
+	-o-transform: rotate(45deg);
+	transform: rotate(45deg);
+	}
+section.content article:nth-of-type(2) form div section#select-address article#all-list{
+	position: absolute;
+	top: -30px;
+	left: 0;
+	display: none;
+	width: 558px;
+	border: 1px solid #096902;
+	z-index: 5;
+	}
+section.content article:nth-of-type(2) form div section#select-address article#all-list span{
+	display: block;
+	background: #096902;
+	color: #fff;
+	padding: 10px;
+	}
+section.content article:nth-of-type(2) form div section#select-address article#all-list span:hover{
+	background: #fff;
+	color: #096902;
+	}
+section.content article:nth-of-type(2) form div ul{
+	list-style: none;
+	overflow: hidden;
+	border: 1px solid #096902;
+	}
+section.content article:nth-of-type(2) form div ul li:first-child{
+	width: 92%;
+	background: #cd0d0d;
+	color: #fff;
+	font-size: 1.2em;
+	padding: 10px;
+	}
+section.content article:nth-of-type(2) form div ul li{
+	float: left;
+	width: 200px;
+	margin: 15px 10px;
+	}

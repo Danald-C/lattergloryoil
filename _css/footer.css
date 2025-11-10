@@ -1,0 +1,57 @@
+@charset "utf-8";
+/* CSS Document */
+
+footer{
+	margin-top: 40px;
+	//height: 400px;
+	//background: red;
+	}
+footer article{
+	/* width: 1000px; */
+	/* margin: 0 auto; */
+	//color: #fff;
+	}
+footer article#info-1{
+	background: #fff;
+	height: 400px;
+	padding: 15px;
+	border-left: 5px solid #cd0d0d;
+	border-right: 5px solid #cd0d0d;
+	}
+footer article#info-1 div#info-1-1 h2{
+	color: #096902;
+	font-size: 2.5em;
+	margin: 30px 0;
+	text-align: center;
+	}
+footer article#info-1 div#info-1-1 p{
+	color: #cd0d0d;
+	width: 400px;
+	font-size: 1.2em;
+	margin: 0 auto;
+	text-align: center;
+	}
+footer article#info-1 div#info-1-2{	
+	width: 900px;
+	margin: 100px auto 0 auto;
+	padding: 20px 0;
+	border-top: thin solid #cd0d0d;
+	}
+footer article#info-1 div#info-1-2 ul{
+	list-style: none;
+	}
+footer article#info-1 div#info-1-2 li{
+	float: left;
+	width: 200px;
+	margin-right: 20px;
+	}
+footer article#info-1 div#info-1-2 li:last-child{
+	margin-right: 0;
+	}
+	
+footer article#info-2{
+	background: #cd0d0d;
+	color: #fff;
+	padding: 20px 0;
+	text-align: center;
+	}

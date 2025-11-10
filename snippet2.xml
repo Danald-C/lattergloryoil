@@ -1,0 +1,32 @@
+function contactAddress(){
+	document.getElementById("select-address").style.display = "block";
+	var
+	address = document.getElementsByClassName("address"),
+	i,
+	selectAddr = document.getElementById("select-address");
+	
+	for(i=0; i<address.length; i++){
+		var get_txt = address[i].getAttribute("alt"), new_txt = document.createTextNode(get_txt), addrOptions = document.createElement("option"), num = i+1;
+		
+		addrOptions.appendChild(new_txt);
+		selectAddr.appendChild(addrOptions);
+		if(i === 1){
+			address[i].style.display = "block";
+		}else{
+			address[i].style.display = "none";
+		}
+	}
+	selectAddr.onchange = function(){
+		var selectedOpt = this.selectedIndex;
+		for(i=0; i<address.length; i++){
+			address[i].style.display = "none";
+		}
+		if(selectedOpt !== 0){
+			document.getElementById("address-"+selectedOpt).style.display = "block";
+			var toStr = selectedOpt.toString(), color = toStr;
+			document.getElementById("address-"+selectedOpt).style.color = "#ae8"+color*3+color*3+color*3;
+			// document.getElementById("address-"+selectedOpt).style.fontSize = selectedOpt+0+"px";
+			console.log(color+color+color);
+		}
+	}
+}

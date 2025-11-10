@@ -1,0 +1,109 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+*{
+	//box-sizing: border-box;
+}
+
+/*limited reset*/
+html, body, div, section, article, aside, header, hgroup, footer, nav, h1, h2, h3, h4, h5, h6, p, blockquote, address, time, span, em, strong, img, ol, ul, li, figure, canvas, video, th, td, tr {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+	}
+
+/*html5 display rule*/
+address, article, aside, canvas, details, figcaption, figure, footer, header, hgroup, nav, menu, section, summary {
+	display: block;
+	}
+
+/* THIS IS THE SEARCH ICON FOR THE SEARCH BOX */
+/* Search icon by IcoMoon, made with http://icomoon.io/app/ */
+@font-face {
+	font-family: 'icomoon';
+	src:url('../_search_icon/fonts/icomoon/icomoon.eot');
+	src:url('../_search_icon/fonts/icomoon/icomoon.eot?#iefix') format('embedded-opentype'),
+		url('../_search_icon/fonts/icomoon/icomoon.woff') format('woff'),
+		url('../_search_icon/fonts/icomoon/icomoon.ttf') format('truetype'),
+		url('../_search_icon/fonts/icomoon/icomoon.svg#icomoon') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+
+html{
+	//background: rgb(216, 213, 188);
+	}
+body{
+	font-family:"Times New Roman", Times, serif;
+	line-height: 1.5em;
+	background-color: rgb(216, 213, 188);
+	color: rgb(76, 67, 65);
+	font-weight: normal;
+	font-style: normal;
+	}
+nav ul{
+	list-style: none;
+	}
+a {
+	text-decoration: none;
+	color: #667F6A;
+	//border-bottom: 1px dotted #667F6A;
+	}
+a:hover {
+	color: #7B798F;
+	//border-bottom: 1px solid #7B798F;
+	}
+a:focus {
+    outline: none;
+	}
+.clear{
+	clear: both;
+	}
+
+.debug{
+	position: absolute;
+	bottom: 150px;
+	right: 0;
+	display: none;
+	padding: 15px;
+	background-color: #fff;
+	color: #000;
+	}
+
+
+.scrollUp{
+	position: fixed;
+	background: #fff;
+	right: 5%;
+	bottom: 10%;
+	display: none;
+	width: 50px;
+	height: 50px;
+	border: thin solid #096902;
+	cursor: pointer;
+	border-radius: 50%;
+	}
+.scrollUp .arrow:after{
+	/* Let it have a space for content but actually contain nothing. */
+	content: "";
+	/* Position the space favorably */
+	position: absolute;
+	right: 13px;
+	top: 15px;
+	/* Make that space display: block; */
+	display: block;
+	/* Give it a size */
+	width: 18px;
+	height: 18px;
+	/* Give it a border & color but no size cos we only need certain axis to show */
+	border: solid #096902;
+	/* Now make only those axis show */
+	border-width: 0 4px 4px 0;
+	border-bottom-right-radius: 8px;
+	/* Now rotate to prefered direction & repeat for all vendor prefix. */
+	-webkit-transform: rotate(-135deg);
+	-ms-transform: rotate(-135deg);
+	transform: rotate(-135deg);
+	}
